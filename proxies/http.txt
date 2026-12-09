@@ -1,1 +1,1 @@
-<tr><td class='hd-ip'>209.97.150.167:3128:US</td><td class='hd-anon'>Elite
+<tr><td class='hd-ip'>31.210.37.198:3310:TR</td><td class='hd-anon'>Elite
